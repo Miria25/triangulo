@@ -1,0 +1,177 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f4f7f8;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+  background: #009688;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+header h1 {
+  margin-bottom: 0.5rem;
+  font-size: 1.8rem;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  background: #00695c;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background: #004d40;
+}
+
+/* Main e cards */
+main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2.5rem;             /* Espaço maior entre os cards */
+  align-items: stretch;     /* Todos os cards da linha têm mesma altura */
+  padding: 2rem;
+}
+
+/* Cada card */
+.triangulo-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  text-align: center;
+  margin-bottom: 1.5rem;   /* Espaço extra entre linhas de cards */
+}
+
+/* Efeito hover */
+.triangulo-card:hover {
+  transform: translateY(-3px);
+  transition: transform 0.2s;
+}
+
+/* Texto do card */
+.triangulo-card p {
+  margin-bottom: 0.5rem;
+  flex-shrink: 0;
+}
+
+/* Imagem dentro do card */
+.triangulo-card img {
+  margin-top: 1rem;
+  max-width: 100%;
+  border-radius: 8px;
+  border: 2px solid #009688;
+  background: #f9f9f9;
+  padding: 0.5rem;
+  flex-shrink: 0;
+}
+
+/* Legenda das fórmulas */
+.legenda {
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+  background: #e0f2f1;
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  display: inline-block;
+  font-style: italic;
+}
+
+/* Footer */
+footer {
+  background: #009688;
+  color: white;
+  padding: 2rem;
+  text-align: center;
+}
+
+footer form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  margin-bottom: 1rem;
+}
+
+footer input, footer textarea {
+  padding: 0.6rem;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  font-family: inherit;
+}
+
+footer button {
+  background: #00695c;
+  color: white;
+  padding: 0.6rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+footer button:hover {
+  background: #004d40;
+}
+
+/* Responsividade */
+
+/* Celular */
+@media (max-width: 600px) {
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+
+  header h1 {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+  }
+
+  main {
+    grid-template-columns: 1fr; /* 1 coluna */
+    gap: 2rem;
+  }
+}
+
+/* Tablet */
+@media (min-width: 601px) and (max-width: 900px) {
+  main {
+    grid-template-columns: repeat(2, 1fr); /* 2 colunas */
+    gap: 2.5rem;
+  }
+}
+
+/* Desktop */
+@media (min-width: 901px) {
+  main {
+    grid-template-columns: repeat(3, 1fr); /* 3 colunas */
+    gap: 2.5rem;
+  }
+}

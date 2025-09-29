@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enciclopédia dos Triângulos</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Enciclopédia dos Triângulos</h1>
+    <nav>
+      <ul>
+        <li><a href="#lados">Por Lados</a></li>
+        <li><a href="#angulos">Por Ângulos</a></li>
+        <li><a href="#formulas">Fórmulas</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Seção: Lados -->
+    <section id="lados">
+      <h2>Classificação por Lados</h2>
+      <div class="triangulo-card">
+        <p><b>Equilátero:</b> Triângulo com três lados iguais.</p>
+        <img src="images/triangulo-equilatero.webp" alt="Triângulo equilátero">
+      </div>
+      <div class="triangulo-card">
+        <p><b>Isósceles:</b> Triângulo com dois lados iguais.</p>
+        <img src="images/triângulo-isósceles-1.webp" alt="Triângulo isósceles">
+      </div>
+      <div class="triangulo-card">
+        <p><b>Escaleno:</b> Triângulo com todos os lados diferentes.</p>
+        <img src="images/escaleno.jfif" alt="Triângulo escaleno">
+      </div>
+    </section>
+
+    <!-- Seção: Ângulos -->
+    <section id="angulos">
+      <h2>Classificação por Ângulos</h2>
+      <div class="triangulo-card">
+        <p><b>Acutângulo:</b> Todos os ângulos menores que 90°.</p>
+        <img src="images/tipos-de-triangulos9.jpg" alt="Triângulo acutângulo">
+      </div>
+      <div class="triangulo-card">
+        <p><b>Retângulo:</b> Possui um ângulo de 90°.</p>
+        <img src="images/retangulo.png" alt="Triângulo retângulo">
+      </div>
+      <div class="triangulo-card">
+        <p><b>Obtusângulo:</b> Possui um ângulo maior que 90°.</p>
+        <img src="images/Triangulo-obtusangulo.png" alt="Triângulo obtusângulo">
+      </div>
+    </section>
+
+    <!-- Seção: Fórmulas -->
+    <section id="formulas">
+      <h2>Fórmulas Básicas</h2>
+
+      <div class="triangulo-card">
+        <p><b>Área geral:</b> A = (b × h) / 2</p>
+        <img src="images/area triangulo.webp" alt="Fórmula da área de um triângulo">
+        <p class="legenda">Legenda: b = base, h = altura, A = área</p>
+      </div>
+
+      <div class="triangulo-card">
+        <p><b>Perímetro:</b> P = a + b + c</p>
+        <img src="images/formula-para-o-perimetro-de-um-triangulo-retangulo.webp" alt="Fórmula do perímetro de um triângulo">
+        <p class="legenda">Legenda: a, b, c = lados do triângulo, P = perímetro</p>
+      </div>
+
+      <div class="triangulo-card">
+        <p><b>Área do triângulo equilátero:</b> A = (L² × √3) / 4</p>
+        <img src="images/formula-da-area-do-triangulo-equilatero.webp" alt="Fórmula do triângulo equilátero">
+        <p class="legenda">Legenda: L = lado do triângulo, A = área</p>
+      </div>
+
+      <div class="triangulo-card">
+        <p><b>Perímetro do triângulo equilátero:</b> P = 3 × L</p>
+        <img src="images/perimetro-do-triangulo-1.png" alt="Fórmula do perímetrodo triângulo equilátero">
+        <p class="legenda">Legenda: L = lado do triângulo, P = perímetro</p>
+      </div>
+
+      <div class="triangulo-card">
+        <p><b>Altura do triângulo:</b> c² = a² + b²</p>
+        <img src="images/altura.png" alt="Fórmula da altura de um triângulo">
+        <p class="legenda">Legenda: c = hipotenusa, a e b = catetos</p>
+      </div>
+      
+      
+      <div class="triangulo-card">
+        <p><b>Altura do triângulo equilátero:</b> h = (√3 × A) / 2</p>
+        <img src="images/altura-triangulo-isosceles-1.jpg" alt="Fórmula da altura de um triângulo equilátero">
+        <p class="legenda">Legenda: h = altura, A = área</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <h3>Feedback</h3>
+    <form id="feedbackForm">
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+      <label for="mensagem">Mensagem:</label>
+      <textarea id="mensagem" name="mensagem" placeholder="Escreva aqui"></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+    <p id="resposta"></p>
+    <p>&copy; 2025 Enciclopédia dos Triângulos</p>
+  </footer>
+</body>
+</html>
